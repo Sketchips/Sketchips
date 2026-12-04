@@ -1,139 +1,52 @@
-<div align="center">
+<p align="center">
+  <img src="assets/masthead.svg" width="100%" alt="Muhamad Ariel Gunawan, Software Engineer (Full Stack & AI)" />
+</p>
 
-<img src="assets/header.svg" width="100%" alt="Muhamad Ariel Gunawan, Software Engineer (Full Stack & AI)" />
+<p align="center">
+  <a href="https://sketchips.github.io"><img src="https://img.shields.io/badge/PORTOFOLIO-sketchips.github.io-1b1b1b?style=for-the-badge&logo=githubpages&logoColor=f2ead8" alt="Portofolio" /></a>
+  <a href="https://github.com/sketchips"><img src="https://img.shields.io/badge/GITHUB-sketchips-9b1c1c?style=for-the-badge&logo=github&logoColor=f2ead8" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/USERNAME-KAMU"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1b1b1b?style=for-the-badge&logo=linkedin&logoColor=f2ead8" alt="LinkedIn" /></a>
+  <a href="mailto:EMAIL-KAMU@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Kirim_Pesan-9b1c1c?style=for-the-badge&logo=gmail&logoColor=f2ead8" alt="Email" /></a>
+</p>
 
-<br/><br/>
+<p align="center"><img src="assets/b-tentang.svg" width="100%" alt="I. Tentang Saya" /></p>
+<p align="center"><img src="assets/tentang.svg" width="100%" alt="Lulusan D3 Teknik Informatika Politeknik Negeri Semarang, fokus web full stack dan AI, terbuka untuk magang, kerja, atau freelance remote" /></p>
 
-<img src="assets/open-to-work.svg" height="40" alt="Terbuka untuk magang remote" />
+<p align="center"><img src="assets/b-stack.svg" width="100%" alt="II. Perangkat Kerja" /></p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/-PHP-1b1b1b?style=flat-square&logo=php&logoColor=f2ead8" alt="PHP" />
+  <img src="https://img.shields.io/badge/-Laravel-9b1c1c?style=flat-square&logo=laravel&logoColor=f2ead8" alt="Laravel" />
+  <img src="https://img.shields.io/badge/-JavaScript-1b1b1b?style=flat-square&logo=javascript&logoColor=f2ead8" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/-TypeScript-9b1c1c?style=flat-square&logo=typescript&logoColor=f2ead8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/-React-1b1b1b?style=flat-square&logo=react&logoColor=f2ead8" alt="React" />
+  <img src="https://img.shields.io/badge/-Next.js-9b1c1c?style=flat-square&logo=nextdotjs&logoColor=f2ead8" alt="Next.js" />
+  <br/>
+  <img src="https://img.shields.io/badge/-PostgreSQL-1b1b1b?style=flat-square&logo=postgresql&logoColor=f2ead8" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/-MySQL-9b1c1c?style=flat-square&logo=mysql&logoColor=f2ead8" alt="MySQL" />
+  <img src="https://img.shields.io/badge/-Nginx-1b1b1b?style=flat-square&logo=nginx&logoColor=f2ead8" alt="Nginx" />
+  <img src="https://img.shields.io/badge/-Python-9b1c1c?style=flat-square&logo=python&logoColor=f2ead8" alt="Python" />
+  <img src="https://img.shields.io/badge/-Flutter-1b1b1b?style=flat-square&logo=flutter&logoColor=f2ead8" alt="Flutter" />
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sketchips.github.io-6366f1?style=for-the-badge&logo=githubpages&logoColor=white)](https://sketchips.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-sketchips-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sketchips)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/USERNAME-KAMU)
-[![Email](https://img.shields.io/badge/Email-Kirim_Pesan-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL-KAMU@gmail.com)
+<p align="center"><img src="assets/b-karier.svg" width="100%" alt="III. Rubrik Karier" /></p>
+<p align="center"><img src="assets/karier.svg" width="100%" alt="Freelance Software and AI Engineer di PT Inosakti Teknologi Indonesia (2026 sampai sekarang); Magang di Kantor Pertanahan Kabupaten Bekasi (16 Nov 2026 sampai 15 Mei 2027); Magang Web Developer di BRIDA Kota Semarang (Sep 2025 sampai Jan 2026)" /></p>
 
-</div>
+<p align="center"><img src="assets/b-proyek.svg" width="100%" alt="IV. Liputan Proyek" /></p>
 
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
+<p align="center">
+  <img src="assets/card-lms.svg" width="49%" alt="LMS Berbasis AI" />
+  <img src="assets/card-sampah.svg" width="49%" alt="Deteksi Sampah dengan CNN" />
+  <img src="assets/card-flexy.svg" width="49%" alt="Flexy" />
+  <img src="assets/card-exam.svg" width="49%" alt="Online Exam" />
+  <img src="assets/card-geosiaga.svg" width="49%" alt="GeoSiaga" />
+  <img src="assets/card-brida.svg" width="49%" alt="Website Resmi dan OJS BRIDA" />
+</p>
 
-## 👨‍💻 Tentang Saya
+<p align="center"><img src="assets/b-kontak.svg" width="100%" alt="V. Hubungi Redaksi" /></p>
 
-Lulusan **D3 Teknik Informatika, Politeknik Negeri Semarang** (IPK 3.73). Saya terbiasa membangun aplikasi web full stack, dan sekarang sedang memperdalam sisi **AI** lewat proyek kuliah dan pekerjaan freelance.
+<p align="center">
+  Ada peluang magang, kerja, atau freelance remote? Redaksi terbuka, silakan hubungi lewat tombol di atas.
+</p>
 
-- 🧩 Fokus: web full stack, backend, dan pemanfaatan AI di aplikasi
-- 🌱 Sedang belajar: computer vision dan sistem berbasis AI
-- 🤝 Aktif di **Polytechnic Computer Club**
-- 📬 Terbuka untuk **magang remote** (backend, software, AI)
-
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Nginx](https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
-> Hapus badge yang belum kamu pakai supaya tidak overclaim.
-
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
-## 💼 Pengalaman
-
-| Periode | Peran | Tempat |
-| :-- | :-- | :-- |
-| 2026 sampai sekarang | Freelance Software and AI Engineer | PT Inosakti Teknologi Indonesia |
-| Nov 2026 sampai Mei 2027 | Magang, Tenaga Teknis Survei & Pemetaan | Kantor Pertanahan Kabupaten Bekasi (BPN), via MagangHub |
-| Sep 2025 sampai Jan 2026 | Magang, Web Developer | Badan Riset dan Inovasi Daerah (BRIDA) Kota Semarang |
-
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
-## 🚀 Proyek Pilihan
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 LMS Berbasis AI
-
-Proyek Tugas Akhir: sistem pembelajaran online dengan fitur asisten belajar.
-
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![AI](https://img.shields.io/badge/-AI-6366f1?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### ♻️ Deteksi Sampah (CNN)
-
-Model deteksi sampah berbasis CNN untuk perangkat mobile (proyek tim).
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![CNN](https://img.shields.io/badge/-CNN-06b6d4?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧾 Flexy
-
-Aplikasi dengan fitur upload QR pembayaran dan cetak struk (dikerjakan bersama tim).
-
-![Full Stack](https://img.shields.io/badge/-Full_Stack-0f172a?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### 📝 Online Exam
-
-Aplikasi ujian online dengan ekspor hasil ke Excel (dikerjakan bersama tim).
-
-![Full Stack](https://img.shields.io/badge/-Full_Stack-0f172a?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗺️ GeoSiaga (2025)
-
-Proyek web yang saya kerjakan pada 2025.
-
-![Web](https://img.shields.io/badge/-Web-6366f1?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏛️ Website Resmi dan OJS (BRIDA)
-
-Pengembangan dan pengelolaan website resmi serta OJS saat magang.
-
-![Web Dev](https://img.shields.io/badge/-Web_Dev-06b6d4?style=flat-square)
-
-</td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" height="6" alt="" />
-
-## 🤝 Ayo Terhubung
-
-Kalau ada peluang magang remote atau kolaborasi proyek, silakan hubungi saya lewat badge di atas atau kunjungi portofolio saya.
-
-<img src="assets/footer.svg" width="100%" alt="footer" />
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Bersambung di sketchips.github.io" /></p>
