@@ -46,7 +46,13 @@
 <p align="center"><img src="assets/b-kontak.svg" width="100%" alt="V. Hubungi Redaksi" /></p>
 
 <p align="center">
-  Ada peluang magang, kerja, atau freelance remote? Redaksi terbuka, silakan hubungi lewat tombol di atas.
+  Ada peluang magang, kerja, atau freelance remote? Redaksi terbuka, silakan hubungi lewat:
+</p>
+
+<p align="center">
+  <a href="mailto:EMAIL-KAMU@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Kirim_Pesan-9b1c1c?style=for-the-badge&logo=gmail&logoColor=f2ead8" alt="Email" /></a>
+  <a href="https://linkedin.com/in/USERNAME-KAMU"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1b1b1b?style=for-the-badge&logo=linkedin&logoColor=f2ead8" alt="LinkedIn" /></a>
+  <a href="https://sketchips.github.io"><img src="https://img.shields.io/badge/PORTOFOLIO-Lihat_Karya-9b1c1c?style=for-the-badge&logo=githubpages&logoColor=f2ead8" alt="Portofolio" /></a>
 </p>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Bersambung di sketchips.github.io" /></p>
