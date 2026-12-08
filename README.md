@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://sketchips.github.io"><img src="https://img.shields.io/badge/PORTOFOLIO-sketchips.github.io-1b1b1b?style=for-the-badge&logo=githubpages&logoColor=f2ead8" alt="Portofolio" /></a>
   <a href="https://github.com/sketchips"><img src="https://img.shields.io/badge/GITHUB-sketchips-9b1c1c?style=for-the-badge&logo=github&logoColor=f2ead8" alt="GitHub" /></a>
-  //<a href="https://linkedin.com/in/USERNAME-KAMU"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1b1b1b?style=for-the-badge&logo=linkedin&logoColor=f2ead8" alt="LinkedIn" /></a>
   <a href="mailto:smrgariel@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Kirim_Pesan-9b1c1c?style=for-the-badge&logo=gmail&logoColor=f2ead8" alt="Email" /></a>
 </p>
 
@@ -51,7 +50,6 @@
 
 <p align="center">
   <a href="mailto:smrgariel@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Kirim_Pesan-9b1c1c?style=for-the-badge&logo=gmail&logoColor=f2ead8" alt="Email" /></a>
-  <a href="https://linkedin.com/in/USERNAME-KAMU"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1b1b1b?style=for-the-badge&logo=linkedin&logoColor=f2ead8" alt="LinkedIn" /></a>
   <a href="https://sketchips.github.io"><img src="https://img.shields.io/badge/PORTOFOLIO-Lihat_Karya-9b1c1c?style=for-the-badge&logo=githubpages&logoColor=f2ead8" alt="Portofolio" /></a>
 </p>
 
