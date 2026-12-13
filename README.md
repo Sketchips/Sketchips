@@ -39,7 +39,7 @@
   <img src="assets/card-flexy.svg" width="49%" alt="Flexy" />
   <img src="assets/card-exam.svg" width="49%" alt="Online Exam" />
   <img src="assets/card-geosiaga.svg" width="49%" alt="GeoSiaga" />
-  <img src="assets/card-brida.svg" width="49%" alt="Website Resmi dan OJS BRIDA" />
+  <img src="assets/card-brida.svg" width="49%" alt="Kelola Website dan Bangun OJS di BRIDA" />
 </p>
 
 <p align="center"><img src="assets/b-kontak.svg" width="100%" alt="V. Hubungi Redaksi" /></p>
